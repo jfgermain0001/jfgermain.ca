@@ -1,0 +1,15 @@
+
+body{
+margin:0;
+background:#000;
+}
+
+.slide{
+width:100%;
+}
+
+.slide img{
+width:100%;
+height:auto;
+display:block;
+}
